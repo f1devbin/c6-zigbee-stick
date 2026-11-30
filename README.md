@@ -60,3 +60,9 @@ python tools/build_site.py     # rebuild the flasher pages (docs/) after changin
 ## License
 
 MIT. The esp-coordinator firmware is MIT (andryblack, tostmann), see `docs/firmware/LICENSE-esp-coordinator.txt`; it contains Espressif's ESP-IDF and Zigbee SDK under their licenses.
+
+---
+
+## По-русски
+
+Прошивка Zigbee-координатора для ESP32-C6: плата превращается в готовый координатор для Home Assistant. Прошивается прямо из браузера, работает с ZBOSS и Zigbee2MQTT, интеграция ставится через HACS.
